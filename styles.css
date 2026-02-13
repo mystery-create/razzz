@@ -1,0 +1,91 @@
+/*
+  styles.css
+  Modern, responsive styling for the portfolio
+  Beginner-friendly, with comments explaining each block
+*/
+
+:root{
+  --bg: #f7f9f8;
+  --card: #ffffff;
+  --text: #0f1720;
+  --muted: #6b7280;
+  --accent: #0f766e; /* user preferred green */
+  --accent-2: #10b981;
+  --glass: rgba(15,118,110,0.06);
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background:var(--bg);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+}
+.container{max-width:1100px;margin:0 auto;padding:2rem}
+
+/* Header */
+.site-header{background:linear-gradient(180deg, rgba(255,255,255,0.8), rgba(255,255,255,0.6));backdrop-filter:blur(6px);position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(0,0,0,0.04)}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.logo{font-weight:700;color:var(--accent);text-decoration:none;font-size:1.1rem}
+.nav{display:flex;gap:1rem}
+.nav a{color:var(--muted);text-decoration:none;padding:0.5rem 0.6rem;border-radius:8px;transition:all .18s}
+.nav a:hover{color:var(--text);background:var(--glass)}
+.nav-toggle{display:none;background:none;border:0;font-size:1.3rem}
+
+/* Hero */
+.hero{padding:4rem 0}
+.hero-inner{display:grid;grid-template-columns:1fr 320px;gap:2rem;align-items:center}
+.hero-copy h1{font-size:2.4rem;margin:0}
+.hero-copy .name{color:var(--accent)}
+.tagline{color:var(--muted);margin:0.5rem 0}
+.meta{color:var(--muted);font-size:0.95rem}
+.cta{margin-top:1rem;display:flex;gap:0.75rem}
+.btn{display:inline-block;padding:0.65rem 1rem;border-radius:10px;text-decoration:none;font-weight:600}
+.btn.primary{background:var(--accent);color:#fff}
+.btn.ghost{border:1px solid rgba(15,118,110,0.12);color:var(--accent)}
+
+.hero-card .card{background:var(--card);padding:1rem;border-radius:12px;box-shadow:0 6px 20px rgba(17,24,39,0.06)}
+.hero-card .social{list-style:none;padding:0;margin:0;display:flex;gap:0.5rem}
+.hero-card .social a{font-size:0.9rem;color:var(--accent)}
+
+/* About */
+.about{padding:3rem 0}
+.lead{color:var(--muted);max-width:70%;}
+.about-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem}
+.card{background:var(--card);padding:1rem;border-radius:12px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+
+/* Skills */
+.skills{padding:3rem 0}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:1rem;margin-top:1rem}
+.skill{background:linear-gradient(180deg, #fff, var(--glass));padding:1rem;border-radius:10px;text-align:center;transition:transform .2s, box-shadow .2s}
+.skill:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(16,185,129,0.08)}
+.skill h4{margin:0 0 0.5rem 0}
+
+/* Contact */
+.contact{padding:3rem 0}
+.contact-form{max-width:640px;display:grid;gap:0.6rem}
+label{font-size:0.9rem;color:var(--muted)}
+input,textarea{padding:0.7rem 0.9rem;border-radius:8px;border:1px solid rgba(15,23,42,0.06);font-size:1rem}
+button[type="submit"]{width:max-content}
+
+/* Footer */
+.site-footer{border-top:1px solid rgba(0,0,0,0.04);padding:1.2rem 0;margin-top:3rem}
+.footer-inner{display:flex;justify-content:space-between;align-items:center}
+.footer-nav a{color:var(--muted);text-decoration:none;margin-left:1rem}
+
+/* Responsive adjustments */
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+}
+@media (max-width:700px){
+  .nav{display:none}
+  .nav-toggle{display:block}
+  .hero-copy h1{font-size:1.8rem}
+  .lead{max-width:100%}
+}
+
+/* Small utility */
+.muted{color:var(--muted)}

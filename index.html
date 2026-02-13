@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PRINCE — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+  <meta name="description" content="PRINCE — Student portfolio">
+  <style> /* minimal in-head fallback for very small screens */
+    :root{--accent:#0f766e}
+  </style>
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="#hero">PRINCE</a>
+      <nav class="nav" id="nav">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero section: intro with call to action -->
+  <section id="hero" class="hero">
+    <div class="container hero-inner">
+      <div class="hero-copy">
+        <h1>Hi, I'm <span class="name">PRINCE</span></h1>
+        <p class="tagline">Computer Science Student — NIT PATNA</p>
+        <p class="meta">Roll No: 2506024 • Branch: Cse</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:princerajkumar678@gmail.com">Email Me</a>
+          <a class="btn ghost" href="#contact">Contact</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <!-- small profile card with quick info -->
+        <div class="card">
+          <h3>About</h3>
+          <p>NIT PATNA — Passionate about algorithms, systems, and web development.</p>
+          <ul class="social">
+            <li><a href="https://github.com/placeholder" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/placeholder" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About section: more detailed bio -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About Me</h2>
+      <p class="lead">I'm a Computer Science student at NIT PATNA. I enjoy solving problems, learning new technologies, and building simple, effective user interfaces.</p>
+      <div class="about-grid">
+        <div class="card">
+          <h3>Education</h3>
+          <p>NIT PATNA — Bachelor of Technology</p>
+        </div>
+        <div class="card">
+          <h3>Roll Number</h3>
+          <p>2506024</p>
+        </div>
+        <div class="card">
+          <h3>Interests</h3>
+          <p>Web development, competitive programming, systems design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills grid: cards showing skills -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2>Skills</h2>
+      <p class="lead">A concise list of technologies and languages I work with.</p>
+      <div class="skills-grid" id="skills-grid">
+        <!-- JS will populate skill cards for clarity and beginner-friendly structure -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section: simple contact form that opens mail client -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Contact</h2>
+      <p class="lead">Want to get in touch? Send a quick message and I'll reply to your email.</p>
+      <form id="contact-form" class="contact-form">
+        <label for="name">Your Name</label>
+        <input id="name" name="name" required>
+
+        <label for="email">Your Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> PRINCE — NIT PATNA</p>
+      <nav class="footer-nav">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
